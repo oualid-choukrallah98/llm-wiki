@@ -1,0 +1,28 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Outputs (ephemeral, not part of the project)
+outputs/
+
+# Raw sources — keep the sample markdown, exclude personal files
+raw/*.pdf
+raw/*.PDF
+raw/*.docx
+raw/*.epub
+
+# Wiki content — personal notes, auto-generated, not part of the project
+wiki/*.md
+wiki/concepts/
+
+# Obsidian local state (personal window layout, open tabs)
+wiki/.obsidian/workspace.json
+wiki/.obsidian/workspace-mobile.json

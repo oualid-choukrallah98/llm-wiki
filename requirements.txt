@@ -1,0 +1,8 @@
+anthropic
+pypdf
+trafilatura
+watchdog
+click
+rich
+python-dotenv
+pyyaml
